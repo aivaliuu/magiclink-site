@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Spotify integration and data use — MagicLink</title>
+  <meta name="description" content="Exactly how MagicLink uses the Spotify Web API: what we read, what we store, and what we never collect.">
+  <meta name="theme-color" content="#0a0a12">
+  <link rel="icon" href="/assets/favicon-64.png">
+  <link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
+  <link rel="stylesheet" href="/assets/site.css">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+
+  <header class="site-header">
+    <div class="wrap">
+      <a class="brand" href="/"><img src="/assets/logo-white-256.png" alt="" width="30" height="30">MagicLink <small>by Magic Music</small></a>
+      <nav class="nav" aria-label="Main">
+        <a href="/#product">Product</a>
+        <a href="/#how">How it works</a>
+        <a href="/spotify">Spotify &amp; data</a>
+        <a href="/about">About</a>
+        <a class="btn sm" href="/contact">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <div class="page-head">
+      <div class="wrap">
+        <span class="eyebrow">Spotify &amp; data</span>
+        <h1>Spotify integration and data use</h1>
+        <p>A plain statement of how MagicLink uses the Spotify Web API: what we read, what we keep, and what we never collect. Last updated December 14, 2026.</p>
+      </div>
+    </div>
+
+    <div class="wrap prose">
+      <h2>Summary</h2>
+      <p>MagicLink is a smart link platform operated by Magic Music (Magic Records). It uses the Spotify Web API for two things: reading public catalogue information so that release pages and our internal tools show accurate titles, artists and artwork, and managing playlists that belong to our own team account.</p>
+      <p>Visitors to a MagicLink page are never asked to log in with Spotify. MagicLink does not receive or store any Spotify user's personal data.</p>
+
+      <h2>What we access</h2>
+      <div class="table-wrap">
+        <table>
+          <thead><tr><th>What</th><th>How</th><th>Why</th></tr></thead>
+          <tbody>
+            <tr><td>Public catalogue information</td><td>App-level access (Client Credentials). Track, album, artist and playlist names, artwork, release details and Spotify links.</td><td>To fill in release pages and forms automatically and show the correct artwork and link.</td></tr>
+            <tr><td>Catalogue search</td><td>App-level access. Search by title, artist, label or product code.</td><td>To find the right release when our team sets up a page or a campaign.</td></tr>
+            <tr><td>Our own playlists</td><td>One Spotify account that belongs to a member of our staff, authorised by that person.</td><td>To create playlists, add tracks and upload cover images for playlists our team runs.</td></tr>
+          </tbody>
+        </table>
+      </div>
+
+      <h2>What we do not access</h2>
+      <ul class="ticks no">
+        <li><strong>No visitor or fan accounts.</strong> There is no "Log in with Spotify" on MagicLink pages.</li>
+        <li><strong>No listening data.</strong> We do not request listening history, recently played tracks, playback state or top items for anyone.</li>
+        <li><strong>No personal profile data.</strong> We do not collect Spotify users' emails, names, countries or subscription details.</li>
+        <li><strong>No playback.</strong> MagicLink pages link to Spotify. Listening happens in Spotify's own apps.</li>
+      </ul>
+
+      <h2>How release pages are measured</h2>
+      <p>When someone opens a MagicLink page or taps a service button, we record that view or click ourselves. This is activity on our own pages. It tells us that a visitor chose to go to a streaming service; it does not tell us, and we do not try to find out, what anyone listened to afterwards.</p>
+      <p>Where a visitor has agreed to advertising cookies, or where the law otherwise permits it, we report those page-view and click events to Meta so that our own advertising can be measured. Those events describe activity on our pages. They contain no Spotify account data and no listening data. Details are in our <a href="/privacy">Privacy Policy</a>.</p>
+
+      <h2>What we store</h2>
+      <p>For each release page we keep the title, artist name, artwork link and destination links so the page loads quickly. Our internal tools also keep catalogue details for the releases and playlists our team works with. We do not store Spotify user data, because we do not receive any.</p>
+
+      <h2>Brand and attribution</h2>
+      <p>MagicLink is an independent product. It is not affiliated with, sponsored by or endorsed by Spotify. Spotify is a trademark of Spotify AB. Links to Spotify open the release on Spotify.</p>
+
+      <h2>Questions</h2>
+      <p>If you are reviewing our integration and need more detail, a walkthrough or test access, write to <a href="mailto:hello@magicrecords.io">hello@magicrecords.io</a>.</p>
+    </div>
+
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <div class="footer-grid">
+        <div>
+          <a class="brand" href="/"><img src="/assets/logo-white-256.png" alt="" width="30" height="30">MagicLink</a>
+          <p style="margin:12px 0 0;max-width:30em">Smart links for music releases, built and operated by Magic Music.</p>
+        </div>
+        <div>
+          <h4>Product</h4>
+          <ul>
+            <li><a href="/#product">Features</a></li>
+            <li><a href="/#how">How it works</a></li>
+            <li><a href="/spotify">Spotify &amp; data</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Company</h4>
+          <ul>
+            <li><a href="/about">About</a></li>
+            <li><a href="/contact">Contact</a></li>
+            <li><a href="/privacy">Privacy Policy</a></li>
+            <li><a href="/terms">Terms of Use</a></li>
+          </ul>
+        </div>
+      </div>
+      <p class="legal-line">© 2026 Magic Records. All rights reserved. MagicLink is a product of Magic Records. Spotify, Apple Music, YouTube Music and Amazon Music are trademarks of their respective owners. MagicLink is not affiliated with, sponsored by or endorsed by any of them.</p>
+    </div>
+  </footer>
+</body>
+</html>
