@@ -24,7 +24,7 @@ The header and footer are repeated in every page. When you change one, change al
 python -m http.server 4173
 ```
 
-Then open http://localhost:4173. Locally, inner pages need the `.html` suffix (`/spotify.html`); on Vercel `cleanUrls` serves them without it.
+Then open http://localhost:4173. Links are relative and extensionless so the site works at a domain root (Vercel) and under a sub-path (GitHub Pages). Locally, open inner pages with the `.html` suffix (`/spotify.html`).
 
 ## Deploy
 
