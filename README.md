@@ -35,7 +35,7 @@ Import the repo in Vercel as a static project (no framework, no build command, o
 Everything on the site must stay true. Confirm each of these first:
 
 - [ ] Audience figures on `/` and `/about` (17M+ playlist followers, 159 playlists, 20M+ YouTube, 700K+ Instagram) are current.
-- [ ] "Magic Records", the Lynnwood address and `hello@magicrecords.io` match the registered business details used in the application.
+- [ ] "Magic Records" and `hello@magicrecords.io` match the registered business details used in the application.
 - [ ] `privacy.html` sections 3, 5 and 8 match what the release pages do in production (consent sheet, Meta Pixel and Conversions API settings, retention).
 - [ ] `spotify.html` matches the scopes and endpoints the Spotify app actually uses.
 - [ ] The privacy policy and terms have had a legal read.
