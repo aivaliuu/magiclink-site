@@ -46,3 +46,7 @@ Everything on the site must stay true. Confirm each of these first:
 - Do not use the Spotify logo, Spotify green as a brand colour, or wording such as "powered by Spotify".
 - Do not put "Spotify" in the product name.
 - Keep the non-affiliation line in the footer.
+
+## Live address
+
+The site is served at **https://link.magicrecords.io** (the smartlink domain). Three host-scoped rewrites in the dashboard repo's `server/vercel.json` proxy `/`, the page names and `/assets/*` to this repo's GitHub Pages build, so a push to `main` here updates the live site within a few minutes. A new page needs its name added to that rewrite and to the reserved smartlink slugs (`server/src/lib/smartlink/slug.js`).
