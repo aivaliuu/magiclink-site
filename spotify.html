@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Spotify integration and data use — MagicLink</title>
-  <meta name="description" content="Exactly how MagicLink uses the Spotify Web API: what we read, what we store, and what we never collect.">
+  <meta name="description" content="How MagicLink uses the Spotify Web API today, and how its planned features would use Spotify authorization.">
   <meta name="theme-color" content="#0a0a12">
   <link rel="icon" href="assets/favicon-64.png">
   <link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
@@ -19,6 +19,7 @@
       <nav class="nav" aria-label="Main">
         <a href="./#product">Product</a>
         <a href="./#how">How it works</a>
+        <a href="./#next">What's next</a>
         <a href="spotify">Spotify &amp; data</a>
         <a href="./#faq">FAQ</a>
         <a href="about">About</a>
@@ -32,23 +33,23 @@
       <div class="wrap">
         <span class="eyebrow">Spotify &amp; data</span>
         <h1>Spotify integration and data use</h1>
-        <p>A plain statement of how MagicLink uses the Spotify Web API: what we read, what we keep, and what we never collect. Last updated December 14, 2026.</p>
+        <p>A plain statement of how MagicLink uses the Spotify Web API today, and how the features we plan to add would use Spotify authorization. Last updated December 19, 2026.</p>
       </div>
     </div>
 
     <div class="wrap prose">
-      <h2>Summary</h2>
+      <h2>Today</h2>
       <p>MagicLink is a smart link platform operated by Magic Music (Magic Records). It uses the Spotify Web API for two things: reading public catalogue information so that release and playlist pages and our internal tools show accurate titles, artists and artwork, and managing playlists that belong to our own team account.</p>
-      <p>Visitors to a MagicLink page are never asked to log in with Spotify. MagicLink does not receive or store any Spotify user's personal data.</p>
+      <p>Today, visitors to a MagicLink page are not asked to log in with Spotify, and MagicLink does not receive or store any Spotify user's personal data. The features we plan to add would change that for listeners who choose to connect; they are described under <a href="#planned">Planned features</a> below.</p>
 
-      <h2>Three commitments</h2>
-      <p>Spotify's Developer Policy and Developer Terms set limits on listener analytics, on advertising use of Spotify data, and on how much data an app may request. This is where MagicLink stands on each.</p>
+      <h2>Where MagicLink stands today</h2>
+      <p>Spotify's Developer Policy and Developer Terms set limits on listener analytics, on advertising use of Spotify data, and on how much data an app may request. This is where MagicLink stands on each today.</p>
       <div class="table-wrap">
         <table>
           <thead><tr><th>Rule</th><th>What MagicLink does</th></tr></thead>
           <tbody>
             <tr><td>No listener analytics</td><td>MagicLink does not use Spotify data to measure listeners. It produces no listener metrics, no listening statistics and no marketing profiles of Spotify users. The numbers it reports are views and clicks on our own pages.</td></tr>
-            <tr><td>No Spotify listening data in advertising</td><td>Our advertising is measured on one thing: a tap on a button on our own page. MagicLink sends no listening activity, no stream counts and no Spotify user data to Meta or any other advertising platform, and it has no means of collecting them, because no visitor ever connects a Spotify account.</td></tr>
+            <tr><td>No Spotify listening data in advertising</td><td>Our advertising is measured on one thing: a tap on a button on our own page. MagicLink sends no listening activity, no stream counts and no Spotify user data to Meta or any other advertising platform, and today it has no means of collecting them, because no visitor connects a Spotify account.</td></tr>
             <tr><td>Only the data needed</td><td>MagicLink asks visitors for no Spotify permissions at all. It reads public catalogue information with app-level access, and uses one staff account, authorised by its owner, only to manage our own playlists.</td></tr>
           </tbody>
         </table>
@@ -66,7 +67,7 @@
         </table>
       </div>
 
-      <h2>What we do not access</h2>
+      <h2>What we do not access today</h2>
       <ul class="ticks no">
         <li><strong>No visitor or fan accounts.</strong> There is no "Log in with Spotify" on MagicLink pages.</li>
         <li><strong>No listening data.</strong> We do not request listening history, recently played tracks, playback state or top items for anyone.</li>
@@ -74,11 +75,37 @@
         <li><strong>No playback.</strong> MagicLink pages link to Spotify. Listening happens in Spotify's own apps.</li>
       </ul>
 
+      <h2 id="planned">Planned features and Spotify authorization</h2>
+      <div class="note"><strong>Status: planned, not live.</strong> Nothing in this section is in the product today. We describe it here so that listeners, partners and Spotify can see where MagicLink is going before we build it. We will introduce each feature only with Spotify's approval for that use.</div>
+      <p>We plan to let a listener connect their Spotify account on a MagicLink page, by choice. This is what it would be used for.</p>
+      <div class="table-wrap">
+        <table>
+          <thead><tr><th>Planned feature</th><th>What it would use</th><th>Why</th></tr></thead>
+          <tbody>
+            <tr><td>Pre-save a release</td><td>Permission to save to the listener's library, used once the release is out.</td><td>So an upcoming release is in the listener's library on release day.</td></tr>
+            <tr><td>One-tap follow of a playlist</td><td>Permission to follow a playlist on the listener's behalf.</td><td>To make the journey from a link to the music shorter.</td></tr>
+            <tr><td>Listening on the linked music</td><td>The listener's recent plays, read with their permission. Spotify returns recent plays as a list; MagicLink would keep only entries for the song or playlist named in that link and discard the rest immediately.</td><td>To know whether a visit led to a real listen of the music the link is for.</td></tr>
+            <tr><td>Real listeners, not bots</td><td>The fact that a visitor authorised with a real Spotify account.</td><td>To remove bot traffic from campaign results.</td></tr>
+            <tr><td>Audience insight for artists and teams</td><td>Totals, by campaign and by country, built from the items above.</td><td>To show artists, labels and their teams which channels and which countries bring their most engaged audience, so marketing effort goes where it works.</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <h3>The limits we are building to</h3>
+      <ul class="ticks yes">
+        <li><strong>Opt-in only.</strong> Connecting Spotify will be the listener's choice. Every link will still open the music without it.</li>
+        <li><strong>Only the linked music.</strong> We will use only the data needed, about the song or playlist named in the smart link. Nothing else from a listener's history will be stored or analysed.</li>
+        <li><strong>Said plainly before connecting.</strong> The screen will state what is read and why.</li>
+        <li><strong>Totals, not profiles.</strong> Reports will show totals by campaign and country, never a profile of an individual listener.</li>
+        <li><strong>Nothing from Spotify to ad platforms.</strong> Advertising will keep being measured on a tap on our own page.</li>
+        <li><strong>Easy to undo.</strong> A listener will be able to disconnect, and their data will be deleted.</li>
+      </ul>
+      <p>We know Spotify's Developer Policy sets limits on analysing listening data, and that parts of this plan need Spotify's agreement. We would rather say so openly and ask than describe a smaller product than the one we intend to build.</p>
+
       <h2>How release pages are measured</h2>
       <p>When someone opens a MagicLink page or taps a service button, we record that view or click ourselves. This is activity on our own pages. It tells us that a visitor chose to go to a streaming service; it does not tell us, and we do not try to find out, what anyone listened to afterwards.</p>
       <p>Where a visitor has agreed to advertising cookies, or where the law otherwise permits it, we report those page-view and click events to Meta so that our own advertising can be measured. Those events describe activity on our pages. They contain no Spotify account data and no listening data. Details are in our <a href="privacy">Privacy Policy</a>.</p>
 
-      <h2>What we store</h2>
+      <h2>What we store today</h2>
       <p>For each release page we keep the title, artist name, artwork link and destination links so the page loads quickly. Our internal tools also keep catalogue details for the releases and playlists our team works with. We do not store Spotify user data, because we do not receive any.</p>
 
       <h2>Brand and attribution</h2>
@@ -105,6 +132,7 @@
           <ul>
             <li><a href="./#product">Features</a></li>
             <li><a href="./#how">How it works</a></li>
+            <li><a href="./#next">What's next</a></li>
             <li><a href="./#faq">FAQ</a></li>
             <li><a href="spotify">Spotify &amp; data</a></li>
           </ul>
